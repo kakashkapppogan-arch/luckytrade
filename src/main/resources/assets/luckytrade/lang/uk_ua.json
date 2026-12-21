@@ -1,0 +1,14 @@
+{
+ "block.luckytrade.casino_table": "Стіл казино",
+ "gui.luckytrade.title": "КАЗИНО УДАЧІ",
+ "gui.luckytrade.stake": "Ставка",
+ "gui.luckytrade.search": "Пошук...",
+ "gui.luckytrade.spin": "КРУТИТИ",
+ "gui.luckytrade.pick": "Обери приз",
+ "gui.luckytrade.put": "Поклади ставку",
+ "gui.luckytrade.low": "Ставка замала",
+ "gui.luckytrade.over": "Переплата!",
+ "gui.luckytrade.result1": "Програш",
+ "gui.luckytrade.result2": "Перемога!",
+ "gui.luckytrade.result3": "ДЖЕКПОТ x2!"
+}

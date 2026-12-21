@@ -1,0 +1,14 @@
+{
+ "block.luckytrade.casino_table": "Casino Table",
+ "gui.luckytrade.title": "LUCKY CASINO",
+ "gui.luckytrade.stake": "Stake",
+ "gui.luckytrade.search": "Search...",
+ "gui.luckytrade.spin": "SPIN",
+ "gui.luckytrade.pick": "Pick a prize",
+ "gui.luckytrade.put": "Add a stake",
+ "gui.luckytrade.low": "Stake too low",
+ "gui.luckytrade.over": "Overpaying!",
+ "gui.luckytrade.result1": "You lost",
+ "gui.luckytrade.result2": "You win!",
+ "gui.luckytrade.result3": "JACKPOT x2!"
+}

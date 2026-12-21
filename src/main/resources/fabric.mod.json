@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "luckytrade",
+  "version": "${version}",
+  "name": "Lucky Trade Casino",
+  "description": "Stake items, pick a prize and spin the wheel.",
+  "license": "MIT",
+  "icon": "assets/luckytrade/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.luckytrade.LuckyTrade"],
+    "client": ["com.luckytrade.client.LuckyTradeClient"]
+  },
+  "depends": { "fabricloader": ">=0.16.14", "minecraft": "~1.21.6", "java": ">=21", "fabric-api": "*" }
+}
